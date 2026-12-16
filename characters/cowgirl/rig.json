@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Cowgirl",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "headPivot": [
     432,
     222
@@ -138,7 +138,7 @@
     },
     {
       "id": "body_inner",
-      "name": "body base",
+      "name": "body base + clothes",
       "nameZh": "身体基底",
       "group": "body",
       "zIndex": 5,
@@ -150,10 +150,10 @@
       "meshRows": 36,
       "src": "./characters/cowgirl/parts/body_inner.png",
       "bounds": {
-        "x": 314,
+        "x": 312,
         "y": 232,
-        "w": 236,
-        "h": 902
+        "w": 240,
+        "h": 904
       },
       "visible": true,
       "opacity": 1
@@ -175,149 +175,17 @@
         "x": 396,
         "y": 222,
         "w": 72,
-        "h": 78
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "skirt_shadow_thigh",
-      "name": "skirt shadow",
-      "nameZh": "裙影",
-      "group": "body",
-      "zIndex": 7,
-      "pivot": [
-        432,
-        620
-      ],
-      "meshCols": 12,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/skirt_shadow_thigh.png",
-      "bounds": {
-        "x": 317,
-        "y": 464,
-        "w": 191,
-        "h": 170
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "bodice_camisole",
-      "name": "camisole",
-      "nameZh": "吊带",
-      "group": "body",
-      "zIndex": 8,
-      "pivot": [
-        432,
-        360
-      ],
-      "meshCols": 12,
-      "meshRows": 10,
-      "src": "./characters/cowgirl/parts/bodice_camisole.png",
-      "bounds": {
-        "x": 376,
-        "y": 338,
-        "w": 112,
-        "h": 120
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "body_vest_shadow",
-      "name": "vest shadow",
-      "nameZh": "马甲影",
-      "group": "body",
-      "zIndex": 9,
-      "pivot": [
-        432,
-        380
-      ],
-      "meshCols": 10,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/body_vest_shadow.png",
-      "bounds": {
-        "x": 376,
-        "y": 383,
-        "w": 112,
-        "h": 45
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "skirt_main",
-      "name": "skirt belt holster",
-      "nameZh": "裙子",
-      "group": "body",
-      "zIndex": 10,
-      "pivot": [
-        432,
-        500
-      ],
-      "meshCols": 14,
-      "meshRows": 12,
-      "src": "./characters/cowgirl/parts/skirt_main.png",
-      "bounds": {
-        "x": 316,
-        "y": 458,
-        "w": 232,
-        "h": 188
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "strap_thigh_R",
-      "name": "thigh strap",
-      "nameZh": "腿环",
-      "group": "body",
-      "zIndex": 11,
-      "pivot": [
-        372,
-        662
-      ],
-      "meshCols": 8,
-      "meshRows": 3,
-      "src": "./characters/cowgirl/parts/strap_thigh_R.png",
-      "bounds": {
-        "x": 330,
-        "y": 648,
-        "w": 84,
-        "h": 28
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "shoe_boots",
-      "name": "boots",
-      "nameZh": "靴子",
-      "group": "body",
-      "zIndex": 12,
-      "pivot": [
-        432,
-        950
-      ],
-      "meshCols": 12,
-      "meshRows": 14,
-      "src": "./characters/cowgirl/parts/shoe_boots.png",
-      "bounds": {
-        "x": 312,
-        "y": 872,
-        "w": 240,
-        "h": 264
+        "h": 86
       },
       "visible": true,
       "opacity": 1
     },
     {
       "id": "jacket_torso",
-      "name": "vest",
+      "name": "vest + scarf",
       "nameZh": "马甲",
       "group": "body",
-      "zIndex": 13,
+      "zIndex": 7,
       "pivot": [
         432,
         320
@@ -326,120 +194,10 @@
       "meshRows": 14,
       "src": "./characters/cowgirl/parts/jacket_torso.png",
       "bounds": {
-        "x": 320,
-        "y": 292,
-        "w": 224,
-        "h": 172
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "body_hair_shadow",
-      "name": "hair shadow",
-      "nameZh": "发影",
-      "group": "body",
-      "zIndex": 14,
-      "pivot": [
-        432,
-        340
-      ],
-      "meshCols": 12,
-      "meshRows": 12,
-      "src": "./characters/cowgirl/parts/body_hair_shadow.png",
-      "bounds": {
         "x": 317,
-        "y": 300,
-        "w": 217,
-        "h": 137
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "collar_scarf",
-      "name": "neck scarf",
-      "nameZh": "围巾",
-      "group": "body",
-      "zIndex": 15,
-      "pivot": [
-        432,
-        300
-      ],
-      "meshCols": 10,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/collar_scarf.png",
-      "bounds": {
-        "x": 386,
         "y": 252,
-        "w": 92,
-        "h": 112
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "arm_R_glove",
-      "name": "glove R",
-      "nameZh": "右手套",
-      "group": "body",
-      "zIndex": 16,
-      "pivot": [
-        240,
-        560
-      ],
-      "meshCols": 8,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/arm_R_glove.png",
-      "bounds": {
-        "x": 198,
-        "y": 543,
-        "w": 72,
-        "h": 73
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "arm_L_cuff",
-      "name": "cuff L",
-      "nameZh": "左腕饰",
-      "group": "body",
-      "zIndex": 17,
-      "pivot": [
-        615,
-        530
-      ],
-      "meshCols": 8,
-      "meshRows": 6,
-      "src": "./characters/cowgirl/parts/arm_L_cuff.png",
-      "bounds": {
-        "x": 600,
-        "y": 529,
-        "w": 46,
-        "h": 43
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "arm_L_bracelet",
-      "name": "bracelet L",
-      "nameZh": "左手链",
-      "group": "body",
-      "zIndex": 18,
-      "pivot": [
-        615,
-        528
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./characters/cowgirl/parts/arm_L_bracelet.png",
-      "bounds": {
-        "x": 607,
-        "y": 516,
-        "w": 31,
-        "h": 28
+        "w": 227,
+        "h": 212
       },
       "visible": true,
       "opacity": 1
@@ -449,7 +207,7 @@
       "name": "face base",
       "nameZh": "脸",
       "group": "head",
-      "zIndex": 19,
+      "zIndex": 8,
       "pivot": [
         432,
         222
@@ -467,77 +225,11 @@
       "opacity": 1
     },
     {
-      "id": "face_bangs_shadow",
-      "name": "bangs shadow",
-      "nameZh": "刘海影",
-      "group": "face",
-      "zIndex": 20,
-      "pivot": [
-        432,
-        222
-      ],
-      "meshCols": 12,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/face_bangs_shadow.png",
-      "bounds": {
-        "x": 348,
-        "y": 112,
-        "w": 168,
-        "h": 115
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "blush_R",
-      "name": "blush R",
-      "nameZh": "腮红",
-      "group": "face",
-      "zIndex": 21,
-      "pivot": [
-        432,
-        222
-      ],
-      "meshCols": 6,
-      "meshRows": 4,
-      "src": "./characters/cowgirl/parts/blush_R.png",
-      "bounds": {
-        "x": 364,
-        "y": 202,
-        "w": 49,
-        "h": 31
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "blush_L",
-      "name": "blush L",
-      "nameZh": "腮红",
-      "group": "face",
-      "zIndex": 22,
-      "pivot": [
-        432,
-        222
-      ],
-      "meshCols": 6,
-      "meshRows": 4,
-      "src": "./characters/cowgirl/parts/blush_L.png",
-      "bounds": {
-        "x": 452,
-        "y": 202,
-        "w": 49,
-        "h": 31
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "eye_R_sclera",
       "name": "eye R sclera",
       "nameZh": "眼白",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 9,
       "pivot": [
         432,
         222
@@ -559,7 +251,7 @@
       "name": "eye L sclera",
       "nameZh": "眼白",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 10,
       "pivot": [
         432,
         222
@@ -581,7 +273,7 @@
       "name": "eye R iris",
       "nameZh": "虹膜",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 11,
       "pivot": [
         432,
         222
@@ -590,10 +282,10 @@
       "meshRows": 8,
       "src": "./characters/cowgirl/parts/eye_R_iris.png",
       "bounds": {
-        "x": 368,
-        "y": 187,
-        "w": 40,
-        "h": 33
+        "x": 366,
+        "y": 185,
+        "w": 44,
+        "h": 35
       },
       "visible": true,
       "opacity": 1
@@ -603,7 +295,7 @@
       "name": "eye L iris",
       "nameZh": "虹膜",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 12,
       "pivot": [
         432,
         222
@@ -612,10 +304,10 @@
       "meshRows": 8,
       "src": "./characters/cowgirl/parts/eye_L_iris.png",
       "bounds": {
-        "x": 458,
-        "y": 188,
-        "w": 40,
-        "h": 32
+        "x": 455,
+        "y": 186,
+        "w": 45,
+        "h": 34
       },
       "visible": true,
       "opacity": 1
@@ -625,7 +317,7 @@
       "name": "eye R highlight",
       "nameZh": "高光",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 13,
       "pivot": [
         432,
         222
@@ -634,10 +326,10 @@
       "meshRows": 6,
       "src": "./characters/cowgirl/parts/eye_R_highlight_main.png",
       "bounds": {
-        "x": 373,
-        "y": 189,
-        "w": 24,
-        "h": 29
+        "x": 371,
+        "y": 187,
+        "w": 33,
+        "h": 33
       },
       "visible": true,
       "opacity": 1
@@ -647,7 +339,7 @@
       "name": "eye L highlight",
       "nameZh": "高光",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 14,
       "pivot": [
         432,
         222
@@ -656,10 +348,10 @@
       "meshRows": 6,
       "src": "./characters/cowgirl/parts/eye_L_highlight_main.png",
       "bounds": {
-        "x": 459,
-        "y": 190,
-        "w": 32,
-        "h": 28
+        "x": 457,
+        "y": 188,
+        "w": 36,
+        "h": 32
       },
       "visible": true,
       "opacity": 1
@@ -669,7 +361,7 @@
       "name": "eye R lashes lower",
       "nameZh": "下睫毛",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 15,
       "pivot": [
         432,
         222
@@ -678,10 +370,10 @@
       "meshRows": 3,
       "src": "./characters/cowgirl/parts/eye_R_lashes_lower.png",
       "bounds": {
-        "x": 382,
-        "y": 208,
-        "w": 26,
-        "h": 12
+        "x": 380,
+        "y": 206,
+        "w": 30,
+        "h": 14
       },
       "visible": true,
       "opacity": 1
@@ -691,7 +383,7 @@
       "name": "eye L lashes lower",
       "nameZh": "下睫毛",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 16,
       "pivot": [
         432,
         222
@@ -700,10 +392,10 @@
       "meshRows": 3,
       "src": "./characters/cowgirl/parts/eye_L_lashes_lower.png",
       "bounds": {
-        "x": 457,
-        "y": 208,
-        "w": 26,
-        "h": 12
+        "x": 455,
+        "y": 206,
+        "w": 30,
+        "h": 14
       },
       "visible": true,
       "opacity": 1
@@ -713,7 +405,7 @@
       "name": "eye R lashes upper",
       "nameZh": "上睫毛",
       "group": "face",
-      "zIndex": 31,
+      "zIndex": 17,
       "pivot": [
         432,
         222
@@ -724,8 +416,8 @@
       "bounds": {
         "x": 360,
         "y": 178,
-        "w": 51,
-        "h": 20
+        "w": 53,
+        "h": 22
       },
       "visible": true,
       "opacity": 1
@@ -735,7 +427,7 @@
       "name": "eye L lashes upper",
       "nameZh": "上睫毛",
       "group": "face",
-      "zIndex": 32,
+      "zIndex": 18,
       "pivot": [
         432,
         222
@@ -744,10 +436,10 @@
       "meshRows": 4,
       "src": "./characters/cowgirl/parts/eye_L_lashes_upper.png",
       "bounds": {
-        "x": 452,
+        "x": 450,
         "y": 178,
-        "w": 52,
-        "h": 20
+        "w": 54,
+        "h": 22
       },
       "visible": true,
       "opacity": 1
@@ -757,7 +449,7 @@
       "name": "eye R closed",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 33,
+      "zIndex": 19,
       "pivot": [
         432,
         222
@@ -779,7 +471,7 @@
       "name": "eye L closed",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 34,
+      "zIndex": 20,
       "pivot": [
         432,
         222
@@ -801,7 +493,7 @@
       "name": "nose",
       "nameZh": "鼻子",
       "group": "face",
-      "zIndex": 35,
+      "zIndex": 21,
       "pivot": [
         432,
         222
@@ -823,7 +515,7 @@
       "name": "mouth cavity",
       "nameZh": "口腔",
       "group": "face",
-      "zIndex": 36,
+      "zIndex": 22,
       "pivot": [
         432,
         222
@@ -845,7 +537,7 @@
       "name": "mouth tongue",
       "nameZh": "舌头",
       "group": "face",
-      "zIndex": 37,
+      "zIndex": 23,
       "pivot": [
         432,
         222
@@ -855,9 +547,9 @@
       "src": "./characters/cowgirl/parts/mouth_tongue.png",
       "bounds": {
         "x": 412,
-        "y": 237,
+        "y": 235,
         "w": 40,
-        "h": 19
+        "h": 21
       },
       "visible": true,
       "opacity": 1
@@ -867,7 +559,7 @@
       "name": "mouth teeth",
       "nameZh": "牙齿",
       "group": "face",
-      "zIndex": 38,
+      "zIndex": 24,
       "pivot": [
         432,
         222
@@ -876,10 +568,10 @@
       "meshRows": 2,
       "src": "./characters/cowgirl/parts/mouth_teeth.png",
       "bounds": {
-        "x": 420,
-        "y": 227,
-        "w": 24,
-        "h": 4
+        "x": 418,
+        "y": 225,
+        "w": 28,
+        "h": 8
       },
       "visible": true,
       "opacity": 1
@@ -889,7 +581,7 @@
       "name": "mouth lip open",
       "nameZh": "张嘴唇线",
       "group": "face",
-      "zIndex": 39,
+      "zIndex": 25,
       "pivot": [
         432,
         222
@@ -911,7 +603,7 @@
       "name": "mouth pout",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 40,
+      "zIndex": 26,
       "pivot": [
         432,
         222
@@ -933,7 +625,7 @@
       "name": "mouth closed",
       "nameZh": "闭嘴",
       "group": "face",
-      "zIndex": 41,
+      "zIndex": 27,
       "pivot": [
         432,
         222
@@ -955,7 +647,7 @@
       "name": "brow R",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 42,
+      "zIndex": 28,
       "pivot": [
         432,
         222
@@ -977,7 +669,7 @@
       "name": "brow L",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 43,
+      "zIndex": 29,
       "pivot": [
         432,
         222
@@ -999,7 +691,7 @@
       "name": "hair side R thin",
       "nameZh": "右侧发",
       "group": "hair",
-      "zIndex": 44,
+      "zIndex": 30,
       "pivot": [
         432,
         222
@@ -1021,7 +713,7 @@
       "name": "hair side L thin",
       "nameZh": "左侧发",
       "group": "hair",
-      "zIndex": 45,
+      "zIndex": 31,
       "pivot": [
         432,
         222
@@ -1043,7 +735,7 @@
       "name": "hair bangs",
       "nameZh": "刘海",
       "group": "hair",
-      "zIndex": 46,
+      "zIndex": 32,
       "pivot": [
         432,
         222
@@ -1053,53 +745,31 @@
       "src": "./characters/cowgirl/parts/hair_bangs.png",
       "bounds": {
         "x": 326,
-        "y": 102,
+        "y": 38,
         "w": 212,
-        "h": 112
+        "h": 176
       },
       "visible": true,
       "opacity": 1
     },
     {
-      "id": "headwear",
+      "id": "headdress_main",
       "name": "cowboy hat",
       "nameZh": "牛仔帽",
       "group": "accessory",
-      "zIndex": 47,
+      "zIndex": 33,
       "pivot": [
         432,
         125
       ],
       "meshCols": 12,
       "meshRows": 10,
-      "src": "./characters/cowgirl/parts/headwear.png",
+      "src": "./characters/cowgirl/parts/headdress_main.png",
       "bounds": {
         "x": 308,
         "y": 30,
         "w": 248,
         "h": 142
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ahoge",
-      "name": "ahoge",
-      "nameZh": "呆毛",
-      "group": "hair",
-      "zIndex": 48,
-      "pivot": [
-        432,
-        90
-      ],
-      "meshCols": 8,
-      "meshRows": 8,
-      "src": "./characters/cowgirl/parts/ahoge.png",
-      "bounds": {
-        "x": 392,
-        "y": 38,
-        "w": 32,
-        "h": 28
       },
       "visible": true,
       "opacity": 1
