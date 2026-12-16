@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "cowgirl",
+  "creator": {
+    "name": "tugutam55-hue",
+    "url": "https://github.com/tugutam55-hue"
+  },
+  "order": 117,
+  "accent": "#3FA7B8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    },
+    "eyeGaze": {
+      "irisX": 8,
+      "irisUpY": 5,
+      "irisDownY": 6,
+      "pupilX": 9,
+      "pupilUpY": 6,
+      "pupilDownY": 7,
+      "highlightMainX": 5,
+      "highlightMainY": 3,
+      "highlightSubX": 3,
+      "highlightSubY": 2
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Cowgirl",
+      "studioTitle": "Cowgirl Studio",
+      "tagline": "薰衣草长发 · 牛仔帽",
+      "featureHint": "粉色围巾、牛仔靴与腰间缎带",
+      "keywords": "Cowgirl 牛仔 薰衣草 cowgirl"
+    },
+    "zh-TW": {
+      "name": "Cowgirl",
+      "studioTitle": "Cowgirl Studio",
+      "tagline": "薰衣草長髮 · 牛仔帽",
+      "featureHint": "粉色圍巾、牛仔靴與腰間緞帶",
+      "keywords": "Cowgirl 牛仔 薰衣草 cowgirl"
+    },
+    "en": {
+      "name": "Cowgirl",
+      "studioTitle": "Cowgirl Studio",
+      "tagline": "Lavender waves and a teal cowboy hat",
+      "featureHint": "Pink scarf, heart boots, waist ribbon",
+      "keywords": "cowgirl lavender cowboy hat pink skirt boots"
+    },
+    "ja": {
+      "name": "Cowgirl",
+      "studioTitle": "Cowgirl Studio",
+      "tagline": "ラベンダーのロングヘアとカウボーイハット",
+      "featureHint": "ピンクのスカーフとハートのブーツ",
+      "keywords": "Cowgirl カウガール ラベンダー"
+    },
+    "ko": {
+      "name": "Cowgirl",
+      "studioTitle": "Cowgirl Studio",
+      "tagline": "라벤더 롱헤어와 카우보이 모자",
+      "featureHint": "핑크 스카프와 하트 부츠",
+      "keywords": "Cowgirl 카우걸 라벤더"
+    }
+  }
+}
